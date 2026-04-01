@@ -1,5 +1,5 @@
-const STATIC_CACHE = 'static-v2';
-const DYNAMIC_CACHE = 'dynamic-v2';
+const STATIC_CACHE = 'static-v3';
+const DYNAMIC_CACHE = 'dynamic-v3';
 // Compute base path so assets work under subpaths (e.g., GitHub Pages)
 const BASE_PATH = new URL('./', self.location).pathname; // e.g., '/repo/' or '/'
 const STATIC_ASSETS = [
